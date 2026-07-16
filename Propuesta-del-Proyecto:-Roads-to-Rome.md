@@ -1,7 +1,7 @@
 # Propuesta del Proyecto: **Roads to Rome**
 Alumnos: Luis Castellanos, Agustín Passerini, Felipe Camps Palacios
 
-##1- Introducción
+## 1- Introducción
 
 El proyecto que vamos a desarrollar es un videojuego estilo Roguelite
 (concepto definido más adelante) ambientado en la época del Imperio
@@ -10,7 +10,7 @@ que fue encarcelado en las catacumbas por una profecía divina y este deberá
 encontrar la manera de escapar. La jugabilidad estará basada en una serie
 de mazmorras compuestas por salas con enemigos que el jugador deberá
 derrotar tras lo cual estos soltarán objetos y oro.
-###1.1: Objetivo:
+### 1.1: Objetivo:
 El objetivo del proyecto será crear un videojuego funcional de exploración,
 combate y aventura hecho en 2D con una vista top-down o cenital y con
 estética pixel art para PC utilizando Java en su versión 8 actualización 481 y
@@ -19,7 +19,7 @@ datos local usando SQLite, la cual se conectará a Java mediante JDBC.
 El proyecto tiene como propósito aplicar conocimientos de programación
 orientada a objetos, investigación autónoma, organización grupal y resolución
 de problemas en el desarrollo de un videojuego funcional.”
-###1.2: Alcance:
+### 1.2: Alcance:
 1.2.1 Alcance mínimo:
 El alcance mínimo incluirá:
 - Un personaje jugable.
@@ -81,7 +81,7 @@ jugador:
    - Nivel máximo alcanzado.
    - Oro acumulado en caja fuerte.
 
-###1.2.2 Alcance deseado:
+### 1.2.2 Alcance deseado:
 - Todo lo encontrado en alcance mínimo.
 - La capacidad de dashear del personaje (realizar un impulso
 rápido para esquivar).
@@ -159,71 +159,71 @@ guarda:
    - Armas utilizadas.
    - Enemigo que lo mató.
 
-###1.3 Temas a investigar:
+### 1.3 Temas a investigar:
 
-###1.3.1 LibGDX:
+### 1.3.1 LibGDX:
 Este framework nos permitirá crear la parte gráfica de nuestro juego,
 por lo que necesitaremos aprender a usarlo, comprender cómo
 funciona y manejar correctamente las herramientas que brinda.
 
-###1.3.2 Tiled:
+### 1.3.2 Tiled:
 Este software nos servirá para la creación de los mapas en 2D que se
 usarán en el juego. Por lo que será fundamental aprender a usarlo y a
 conectarlo con LibGDX.
 
-###1.3.3 Sprites:
+### 1.3.3 Sprites:
 Deberemos investigar cómo es que se usan los sprites para aplicarlos
 a nuestro juego, así como buscar Sprites ya existentes que nos
 puedan ayudar.
 
-###1.3.4 Animaciones:
+### 1.3.4 Animaciones:
 Será fundamental para darle un acabado estético al proyecto que este
 tenga animaciones. Deberemos aprender a hacerlas por nuestra
 cuenta o bien encontrar un método más fácil para ahorrar tiempo en
 ellas.
 
-###1.3.5 Música y efectos de sonido:
+### 1.3.5 Música y efectos de sonido:
 La implementación de una banda sonora o un OST (Original Sound
 Track) mejorará la inmersión de nuestro videojuego, así como
 agregarle efectos de sonido. Deberemos aprender a hacerlos o, en su
 defecto, de dónde conseguirlos, además de cómo implementarlos.
 
-###1.3.6 Control de versiones con Git y GitHub:
+### 1.3.6 Control de versiones con Git y GitHub:
 Es fundamental para tener un proyecto más ordenado aprender a
 manejar las versiones y las actualizaciones con Git, así como tener
 asociado al proyecto un repositorio de GitHub. Esto facilitará la
 creación del proyecto así como su posterior corrección.
 
-###1.3.7 Generación procedural:
+### 1.3.7 Generación procedural:
 Si nuestro propósito es que los niveles se generen al azar a partir de
 una base de salas creadas, deberemos aprender cómo funciona la
 generación procedural y cómo aplicarla en Java.
 
-###1.3.8 Aplicación de base de datos local:
+### 1.3.8 Aplicación de base de datos local:
 Para guardar la información de las partidas jugadas y el oro guardado
 en la caja fuerte se necesitará conectar el videojuego con una base de
 datos local. Deberemos aprender sobre JDBC para conectar Java con
 SQLite.
 
-###1.3.9 Consultas básicas en SQL:
+### 1.3.9 Consultas básicas en SQL:
 Es una parte fundamental de SQL aprender cómo funcionan las
 consultas y cómo realizarlas. Deberemos investigar sobre el tema para
 poder aprovechar nuestra base de datos.
 
-###1.3.10 Diseño de tablas de base de datos:
+### 1.3.10 Diseño de tablas de base de datos:
 Tendremos que aprender a diseñar una base de datos efectiva y no
 redundante para que funcione de manera óptima. Tendremos que
 diseñar correctamente cada tabla, así como sus relaciones, PKs y
 atributos.
 
-###1.3.11 Herramienta de organización de tareas:
+### 1.3.11 Herramienta de organización de tareas:
 Pensamos en utilizar Notion para organizar las tareas y dividirlas para
 mayor eficiencia y un mejor trabajo en equipo. Debemos investigar
 cómo funciona y cómo se usa apropiadamente.
 
-##2- Descripción
+## 2- Descripción
 
-###2.1 Contexto e historia:
+### 2.1 Contexto e historia:
 El juego transcurre durante el siglo V en lo que hoy es Italia. En el juego el
 usuario controla un personaje que fue encarcelado en las catacumbas del
 Imperio Romano de Occidente tras una profecía divina que decía que
@@ -244,7 +244,7 @@ de una página sobre lugares turísticos en Roma.
 
 URL: https://www.walksinsiderome.com/es/blog/rome-catacombs-tour-explore-underground/
 
-###2.2 Apartado gráfico:
+### 2.2 Apartado gráfico:
 El juego tendrá una vista estilo top-down (de perspectiva cenital) y tendrá un
 estilo de dibujo 2D hecho con pixel art. Los diseños de escenarios, armas y
 personajes están fuertemente inspirados en la época y cultura en la que
@@ -256,7 +256,7 @@ Referencia visual de la perspectiva top-down que utilizaremos. Extraída de
 una serie de assets compartidos por el usuario de Reddit Max_attacks17
 URL: https://www.reddit.com/r/PixelArt/comments/16fvgaj/free_assets_top_down_game/?tl=es-419
 
-###2.3 Jugabilidad:
+### 2.3 Jugabilidad:
 En el videojuego el jugador controla a un personaje con una barra de vida de
 10 PS (puntos de salud) y una barra de energía que se desgastará cuando el
 personaje corra y volverá a subir lentamente de manera pasiva. El personaje
@@ -319,7 +319,7 @@ de elección con ventajas y desventajas. Extraída de una tienda para comprar
 el juego.
 
 URL: Comprar Shotgun King: The Final Checkmate Steam PC PS5 PS4 Switch Xbox
-###2.4 Aplicación de base de datos: El videojuego incorporará un
+### 2.4 Aplicación de base de datos: El videojuego incorporará un
 sistema de guardado mediante una base de datos local en SQL. Esta base
 de datos guardará información como datos del jugador como el nombre, el
 
@@ -329,7 +329,7 @@ datos de cada partida jugada, a modo de historial, y se guardará por ejemplo
 el nivel al que se llegó o la cantidad de enemigos que asesinó en esa partida
 específica. Esta base de datos será de utilidad al poder guardar la
 información entre ejecuciones del juego, a diferencia de una variable común.
-###2.5 Inspiración: El juego está inspirado en un videojuego para celulares
+### 2.5 Inspiración: El juego está inspirado en un videojuego para celulares
 llamado Soul Knight, que está a su vez inspirado en un juego para PC
 llamado Enter the Gungeon. Estos juegos entran en el catálogo de Roguelite,
 que es una versión más relajada de un Roguelike. Un Roguelike es un tipo de
@@ -348,7 +348,7 @@ tienda de PlayStation.
 
 URL: https://store.playstation.com/es-es/concept/216187
 
-###2.6 Controles: El personaje se moverá en las cuatro direcciones con W,
+### 2.6 Controles: El personaje se moverá en las cuatro direcciones con W,
 A, S y D sin importar hacia dónde esté mirando. La dirección hacia la cual
 está mirando el personaje se maneja con el mouse, por lo que el personaje
 siempre mirará en esa dirección. Con la E se podrá interactuar con objetos
@@ -365,9 +365,9 @@ mejoras al final de cada nivel. Con clic derecho con determinados objetos se
 podrá bloquear, reduciendo el daño en un porcentaje o anulando por
 completo dependiendo del objeto.
 
-##3- Tácticas de trabajo
+## 3- Tácticas de trabajo
 
-###3.1- Modo de trabajo: Para lograr un resultado óptimo en el tiempo
+### 3.1- Modo de trabajo: Para lograr un resultado óptimo en el tiempo
 deseado vamos a tener que trabajar en conjunto. Dividir las tareas no
 significa que uno solo hace lo suyo y desconoce lo demás, hay que evitar eso
 y priorizar que todos sepamos todo. Sin embargo no sería efectivo trabajar
@@ -378,55 +378,55 @@ habrá dos personas para cubrirlo. Esta forma de trabajo se complementará
 con GitHub ya que nos permite enviar comentarios con las diferentes
 versiones, lo que nos puede ayudar a poner en contexto al otro de qué es lo
 que cambió de una versión a otra y favorece la comunicación.
-###3.2- División de tareas: Sumado a lo anteriormente dicho, habrán
+### 3.2- División de tareas: Sumado a lo anteriormente dicho, habrán
 tareas menores específicas de cada uno, esto para ahorrar tiempo. Si bien
 todos tendremos el apoyo de todos, y estas divisiones pueden variar, será
 más cómodo dividirnos de la siguiente manera:
-###3.2.1- Agustín Passerini:
+### 3.2.1- Agustín Passerini:
 Encargado principalmente de los escenarios. Investigará e
 implementará la generación procedural al juego. Diseñará los distintos
 escenarios y tendrá un gran impacto en la continuidad del juego.
 También se encargará de los cofres y los distintos objetos, así como
 del funcionamiento de los mismos.
-###3.2.2- Luis Castellanos:
+### 3.2.2- Luis Castellanos:
 Principal encargado del estilo Roguelite, al ser el encargado del
 sistema monetario y de la muerte persistente. Además de esto se
 encargará de la base de datos, del diseño de la misma y de los datos
 que guarda, y el OST.
-###3.2.3- Felipe Camps:
+### 3.2.3- Felipe Camps:
 Se encargará de los assets y el diseño de personajes, así como
 también las animaciones de los mismos. Esto incluye tanto al
 personaje jugable como a los enemigos. También se encargará del
 sistema de movimiento y de combate. Por último será encargado de
 las estadísticas del personaje y el sistema de mejora de las mismas
-###3.3- Etapas: Para organizar el desarrollo del videojuego, el proyecto se
+### 3.3- Etapas: Para organizar el desarrollo del videojuego, el proyecto se
 dividirá en varias etapas. Cada una tendrá objetivos específicos que
 permitirán avanzar de manera ordenada y facilitarán la detección y corrección
 de errores.
-###3.3.1 Investigación y planificación:
+### 3.3.1 Investigación y planificación:
 Esta etapa incluye la investigación sobre LibGDX, SQLite, Git/GitHub, Tiled y
 generación procedural entre otros detallados anteriormente. Prepararemos la
 organización del equipo mediante Notion. También terminaremos de pulir el
 diseño inicial de la historia, mecánicas y estructura del juego.
-###3.3.2 Desarrollo de la base del proyecto:
+### 3.3.2 Desarrollo de la base del proyecto:
 Pasando con la creación del proyecto en sí, en esta etapa configuraremos el
 entorno de desarrollo, crearemos el proyecto en LibGDX. Crearemos el
 personaje principal y su sistema de movimiento, crearemos la cámara y nos
 enfocaríamos en el renderizado del mapa y manejo de sprites.
-###3.3.3 Implementación de las mecánicas principales:
+### 3.3.3 Implementación de las mecánicas principales:
 Con la base del juego hecha, en esta etapa apuntaremos a cumplir con los
 requisitos mínimos en cuestión de jugabilidad. Implementaremos los sistemas
 de vida y combate, el de inventario, agregaríamos enemigos básicos, objetos,
 cofres y recompensas. Además apuntaríamos a implementar la generación
 procedural de las mazmorras.
-###3.3.4 Sistemas complementarios:
+### 3.3.4 Sistemas complementarios:
 En esta etapa nos enfocaremos en los detalles complementarios del juego,
 cosas externas a la jugabilidad para alcanzar los demás requisitos mínimos y
 llegar a tener un juego bien hecho. Incluiríamos la integración de la base de
 datos SQLite para guardar partidas, las pantallas de inicio, victoria y derrota,
 el sistema de modificadores, la música y los efectos de sonido.
 
-###3.3.5 Funcionalidades del alcance deseado:
+### 3.3.5 Funcionalidades del alcance deseado:
 Una vez finalizado el alcance mínimo, se implementarán las funciones
 adicionales si el tiempo lo permite, entre ellas están los nuevos personajes y
 sus respectivas skins, la habilidad del dash y sistema de estamina, un
@@ -434,7 +434,7 @@ sistema de bloqueo, las tiendas y el sistema monetario, los mini jefes, el jefe
 final y el sistema de progreso permanente. Además agregaríamos,
 nuevamente si el tiempo lo permite, más enemigos, armas, modificadores y
 niveles.
-###3.4- Criterios y decisiones: Como criterio para decidir si un aspecto
+### 3.4- Criterios y decisiones: Como criterio para decidir si un aspecto
 debe entrar en el alcance mínimo o lo dejamos para el alcance deseado
 evaluamos la complejidad y la cantidad del mismo. Por ejemplo, no es lo
 mismo diseñar un personaje jugable que diseñar tres, puesto que cada uno
@@ -446,9 +446,9 @@ mecánicas diferentes y usos completamente distintos puede llegar a
 complicarse más. Por último, también priorizamos hacer un juego funcional y
 medianamente atractivo, sin resignar nuestras ideas.
 
-##4- Aportes
+## 4- Aportes
 
-###4.1 Mecánica de decisiones:
+### 4.1 Mecánica de decisiones:
 El juego, como ya se mencionó, estará inspirado en Roguelites como Soul
 Knight. Sin embargo, el eje central del juego estará en elegir, de ahí el
 nombre ya que además de que el juego termina al llegar a Roma, referencia
@@ -458,12 +458,12 @@ juego. Soul Knight cuenta con una mecánica similar que permite elegir una
 mejora cada ciertos niveles, pero decidimos llevarla más allá para que cada
 elección tenga un peso mayor y haya momentos en los que lejos de elegir la
 mejor opción el usuario deba elegir la menos mala.
-###4.2 Ambientación romana:
+### 4.2 Ambientación romana:
 También aportamos la ambientación romana del siglo V, de esta manera
 concuerda con la época. La ambientación se basaría en los escenarios, las
 armas, los personajes, etc.
 
-###4.3 Diferenciación al Roguelike:
+### 4.3 Diferenciación al Roguelike:
 Nuestro videojuego tendrá un sistema de progresión más allá de las partidas
 que se aleja del Roguelike clásico y se acerca más a un Roguelite. Este
 sistema consta de la progresión del personaje al mejorar sus estadísticas
