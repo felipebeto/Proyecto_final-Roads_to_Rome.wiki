@@ -1,7 +1,7 @@
 # Propuesta del Proyecto: **Roads to Rome**
 Alumnos: Luis Castellanos, Agustín Passerini, Felipe Camps Palacios
 
-## 1- Introducción
+# 1- Introducción
 
 El proyecto que vamos a desarrollar es un videojuego estilo Roguelite
 (concepto definido más adelante) ambientado en la época del Imperio
@@ -10,7 +10,7 @@ que fue encarcelado en las catacumbas por una profecía divina y este deberá
 encontrar la manera de escapar. La jugabilidad estará basada en una serie
 de mazmorras compuestas por salas con enemigos que el jugador deberá
 derrotar tras lo cual estos soltarán objetos y oro.
-### 1.1: Objetivo:
+## 1.1: Objetivo:
 El objetivo del proyecto será crear un videojuego funcional de exploración,
 combate y aventura hecho en 2D con una vista top-down o cenital y con
 estética pixel art para PC utilizando Java en su versión 8 actualización 481 y
@@ -19,8 +19,8 @@ datos local usando SQLite, la cual se conectará a Java mediante JDBC.
 El proyecto tiene como propósito aplicar conocimientos de programación
 orientada a objetos, investigación autónoma, organización grupal y resolución
 de problemas en el desarrollo de un videojuego funcional.”
-### 1.2: Alcance:
-1.2.1 Alcance mínimo:
+## 1.2: Alcance:
+### 1.2.1 Alcance mínimo:
 El alcance mínimo incluirá:
 - Un personaje jugable.
 - Sistema de movimiento.
@@ -31,9 +31,7 @@ generadas de manera procedural. Cada mazmorra está
 compuesta por entre cuatro y seis salas además de la sala de
 entrada en la que aparece el personaje.
 - Para completar cada sala se deben derrotar a todos los
-enemigos de la misma. Hasta entonces las puertas de la sala
-
-estarán cerradas y se abrirán recién tras derrotar a todos los
+enemigos de la misma. Hasta entonces las puertas de la sala estarán cerradas y se abrirán recién tras derrotar a todos los
 enemigos.
 - Para completar un nivel se necesita llegar a la sala de salida,
 que está ubicada siempre al final de la mazmorra.
@@ -122,7 +120,6 @@ las siguientes partidas.
    - Lanza.
    - Arco.
    - Espadón.
-
    - Machete.
    - Escudo.
    - Flecha.
@@ -159,7 +156,7 @@ guarda:
    - Armas utilizadas.
    - Enemigo que lo mató.
 
-### 1.3 Temas a investigar:
+## 1.3 Temas a investigar:
 
 ### 1.3.1 LibGDX:
 Este framework nos permitirá crear la parte gráfica de nuestro juego,
@@ -221,9 +218,9 @@ Pensamos en utilizar Notion para organizar las tareas y dividirlas para
 mayor eficiencia y un mejor trabajo en equipo. Debemos investigar
 cómo funciona y cómo se usa apropiadamente.
 
-## 2- Descripción
+# 2- Descripción
 
-### 2.1 Contexto e historia:
+## 2.1 Contexto e historia:
 El juego transcurre durante el siglo V en lo que hoy es Italia. En el juego el
 usuario controla un personaje que fue encarcelado en las catacumbas del
 Imperio Romano de Occidente tras una profecía divina que decía que
@@ -232,21 +229,17 @@ A lo largo del juego el jugador deberá ingeniárselas para sobrevivir mientras
 intenta encontrar la salida de ese lugar. Finalmente llega al centro de las
 catacumbas, ubicado en Roma, donde, en el alcance deseado, para escapar
 debe enfrentarse al mismísimo emperador. Una vez lo vence, cae el imperio
-al no poder aguantar las invasiones barbáricas sin su líder, y el personaje
-
-escapa cumpliendo la profecía. En el alcance mínimo el personaje encuentra
+al no poder aguantar las invasiones barbáricas sin su líder, y el personaje escapa cumpliendo la profecía. En el alcance mínimo el personaje encuentra
 una llave para salir de las catacumbas y escapa con éxito.
 
-![alt](https://github.com/felipebeto/Proyecto_final-Roads_to_Rome/blob/main/imagenes/shotgunking.png)
+![alt](https://github.com/felipebeto/Proyecto_final-Roads_to_Rome/blob/main/imagenes/catacumba.jpg)
 
 Referencia visual de la ambientación de las catacumbas romanas. Servirá de
-orientación para el diseño de salas, pero habrá libertades creativas. Extraída
-
-de una página sobre lugares turísticos en Roma.
+orientación para el diseño de salas, pero habrá libertades creativas. Extraída de una página sobre lugares turísticos en Roma.
 
 URL: https://www.walksinsiderome.com/es/blog/rome-catacombs-tour-explore-underground/
 
-### 2.2 Apartado gráfico:
+## 2.2 Apartado gráfico:
 El juego tendrá una vista estilo top-down (de perspectiva cenital) y tendrá un
 estilo de dibujo 2D hecho con pixel art. Los diseños de escenarios, armas y
 personajes están fuertemente inspirados en la época y cultura en la que
@@ -254,11 +247,14 @@ transcurre, pero con ciertas libertades creativas, por ejemplo en el diseño de
 las catacumbas, que serán más grandes y detalladas por motivos estéticos y
 de jugabilidad.
 
+![alt](https://github.com/felipebeto/Proyecto_final-Roads_to_Rome/blob/main/imagenes/topdown.jpg)
+
 Referencia visual de la perspectiva top-down que utilizaremos. Extraída de
 una serie de assets compartidos por el usuario de Reddit Max_attacks17
+
 URL: https://www.reddit.com/r/PixelArt/comments/16fvgaj/free_assets_top_down_game/?tl=es-419
 
-### 2.3 Jugabilidad:
+## 2.3 Jugabilidad:
 En el videojuego el jugador controla a un personaje con una barra de vida de
 10 PS (puntos de salud) y una barra de energía que se desgastará cuando el
 personaje corra y volverá a subir lentamente de manera pasiva. El personaje
@@ -272,7 +268,7 @@ para pasar al siguiente nivel. Al matar a todos los enemigos de una sala el
 jugador podrá conseguir oro o también al abrir un cofre, ambos métodos
 estando sujetos a una probabilidad a definir. Con el oro se puede comprar
 armas o demás objetos en tiendas que ocasionalmente aparecerán en las
-mazmorras.![alt](url)
+mazmorras.
 Cada vez que el jugador completa un nivel, este deberá decidir entre dos
 modificadores dados por el juego sobre cómo seguirá su partida. Las
 opciones están compuestas por una ventaja para el jugador y una
@@ -308,30 +304,29 @@ mínimo y por ende podrán no estar en el juego final. Ante cualquier duda en
 el 1.2 están ambos alcances para saber a qué versión pertenece cada
 mecánica
 
-Captura del videojuego “Soul Knight”. Es una referencia de cómo serán las
-salas, el estilo de combate y los enemigos. Extraída de una reseña sobre el
+![alt](https://github.com/felipebeto/Proyecto_final-Roads_to_Rome/blob/main/imagenes/soul.jpg)
 
-juego en toucharcade.
+Captura del videojuego “Soul Knight”. Es una referencia de cómo serán las
+salas, el estilo de combate y los enemigos. Extraída de una reseña sobre el juego en toucharcade.
 
 URL: https://toucharcade.com/2017/03/10/soul-knight-review/
 
-Captura del videojuego “Shotgun King”. Servirá como referencia del sistema
-de elección con ventajas y desventajas. Extraída de una tienda para comprar
+![alt](https://github.com/felipebeto/Proyecto_final-Roads_to_Rome/blob/main/imagenes/shotgunking.png)
 
-el juego.
+Captura del videojuego “Shotgun King”. Servirá como referencia del sistema
+de elección con ventajas y desventajas. Extraída de una tienda para comprar el juego.
 
 URL: Comprar Shotgun King: The Final Checkmate Steam PC PS5 PS4 Switch Xbox
-### 2.4 Aplicación de base de datos: El videojuego incorporará un
-sistema de guardado mediante una base de datos local en SQL. Esta base
-de datos guardará información como datos del jugador como el nombre, el
 
-oro de la caja fuerte, el total de enemigos asesinados y las mejoras de cada
+## 2.4 Aplicación de base de datos: El videojuego incorporará un
+sistema de guardado mediante una base de datos local en SQL. Esta base
+de datos guardará información como datos del jugador como el nombre, el oro de la caja fuerte, el total de enemigos asesinados y las mejoras de cada
 personaje. También, exclusivamente del alcance deseado, se guardarán
 datos de cada partida jugada, a modo de historial, y se guardará por ejemplo
 el nivel al que se llegó o la cantidad de enemigos que asesinó en esa partida
 específica. Esta base de datos será de utilidad al poder guardar la
 información entre ejecuciones del juego, a diferencia de una variable común.
-### 2.5 Inspiración: El juego está inspirado en un videojuego para celulares
+## 2.5 Inspiración: El juego está inspirado en un videojuego para celulares
 llamado Soul Knight, que está a su vez inspirado en un juego para PC
 llamado Enter the Gungeon. Estos juegos entran en el catálogo de Roguelite,
 que es una versión más relajada de un Roguelike. Un Roguelike es un tipo de
@@ -343,14 +338,14 @@ partida. También el hecho de elegir entre dos opciones que te ayudan y te
 perjudican a la vez, fue usada en juegos como “Cob Can Move” o “Shotgun
 King”.
 
-Captura del videojuego “Enter the Gungeon”. Sirve como referencia de las
-salas, el estilo de combate y punto de vista. Extraída de la página oficial de la
+![alt](https://github.com/felipebeto/Proyecto_final-Roads_to_Rome/blob/main/imagenes/gungeon.jpg)
 
-tienda de PlayStation.
+Captura del videojuego “Enter the Gungeon”. Sirve como referencia de las
+salas, el estilo de combate y punto de vista. Extraída de la página oficial de la tienda de PlayStation.
 
 URL: https://store.playstation.com/es-es/concept/216187
 
-### 2.6 Controles: El personaje se moverá en las cuatro direcciones con W,
+## 2.6 Controles: El personaje se moverá en las cuatro direcciones con W,
 A, S y D sin importar hacia dónde esté mirando. La dirección hacia la cual
 está mirando el personaje se maneja con el mouse, por lo que el personaje
 siempre mirará en esa dirección. Con la E se podrá interactuar con objetos
@@ -367,9 +362,9 @@ mejoras al final de cada nivel. Con clic derecho con determinados objetos se
 podrá bloquear, reduciendo el daño en un porcentaje o anulando por
 completo dependiendo del objeto.
 
-## 3- Tácticas de trabajo
+# 3- Tácticas de trabajo
 
-### 3.1- Modo de trabajo: Para lograr un resultado óptimo en el tiempo
+## 3.1- Modo de trabajo: Para lograr un resultado óptimo en el tiempo
 deseado vamos a tener que trabajar en conjunto. Dividir las tareas no
 significa que uno solo hace lo suyo y desconoce lo demás, hay que evitar eso
 y priorizar que todos sepamos todo. Sin embargo no sería efectivo trabajar
@@ -380,7 +375,7 @@ habrá dos personas para cubrirlo. Esta forma de trabajo se complementará
 con GitHub ya que nos permite enviar comentarios con las diferentes
 versiones, lo que nos puede ayudar a poner en contexto al otro de qué es lo
 que cambió de una versión a otra y favorece la comunicación.
-### 3.2- División de tareas: Sumado a lo anteriormente dicho, habrán
+## 3.2- División de tareas: Sumado a lo anteriormente dicho, habrán
 tareas menores específicas de cada uno, esto para ahorrar tiempo. Si bien
 todos tendremos el apoyo de todos, y estas divisiones pueden variar, será
 más cómodo dividirnos de la siguiente manera:
@@ -401,7 +396,7 @@ también las animaciones de los mismos. Esto incluye tanto al
 personaje jugable como a los enemigos. También se encargará del
 sistema de movimiento y de combate. Por último será encargado de
 las estadísticas del personaje y el sistema de mejora de las mismas
-### 3.3- Etapas: Para organizar el desarrollo del videojuego, el proyecto se
+## 3.3- Etapas: Para organizar el desarrollo del videojuego, el proyecto se
 dividirá en varias etapas. Cada una tendrá objetivos específicos que
 permitirán avanzar de manera ordenada y facilitarán la detección y corrección
 de errores.
@@ -448,9 +443,9 @@ mecánicas diferentes y usos completamente distintos puede llegar a
 complicarse más. Por último, también priorizamos hacer un juego funcional y
 medianamente atractivo, sin resignar nuestras ideas.
 
-## 4- Aportes
+# 4- Aportes
 
-### 4.1 Mecánica de decisiones:
+## 4.1 Mecánica de decisiones:
 El juego, como ya se mencionó, estará inspirado en Roguelites como Soul
 Knight. Sin embargo, el eje central del juego estará en elegir, de ahí el
 nombre ya que además de que el juego termina al llegar a Roma, referencia
@@ -460,12 +455,13 @@ juego. Soul Knight cuenta con una mecánica similar que permite elegir una
 mejora cada ciertos niveles, pero decidimos llevarla más allá para que cada
 elección tenga un peso mayor y haya momentos en los que lejos de elegir la
 mejor opción el usuario deba elegir la menos mala.
-### 4.2 Ambientación romana:
+
+## 4.2 Ambientación romana:
 También aportamos la ambientación romana del siglo V, de esta manera
 concuerda con la época. La ambientación se basaría en los escenarios, las
 armas, los personajes, etc.
 
-### 4.3 Diferenciación al Roguelike:
+## 4.3 Diferenciación al Roguelike:
 Nuestro videojuego tendrá un sistema de progresión más allá de las partidas
 que se aleja del Roguelike clásico y se acerca más a un Roguelite. Este
 sistema consta de la progresión del personaje al mejorar sus estadísticas
