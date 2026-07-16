@@ -13,7 +13,7 @@ derrotar tras lo cual estos soltarán objetos y oro.
 ## 1.1: Objetivo:
 El objetivo del proyecto será crear un videojuego funcional de exploración,
 combate y aventura hecho en 2D con una vista top-down o cenital y con
-estética pixel art para PC utilizando Java en su versión 8 actualización 481 y
+estética pixel art para PC utilizando Java en su versión 11 y
 el framework LibGDX en su versión 1.14.2. También usaremos una base de
 datos local usando SQLite, la cual se conectará a Java mediante JDBC.
 El proyecto tiene como propósito aplicar conocimientos de programación
