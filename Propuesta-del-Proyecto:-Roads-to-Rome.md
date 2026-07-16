@@ -237,7 +237,7 @@ al no poder aguantar las invasiones barbáricas sin su líder, y el personaje
 escapa cumpliendo la profecía. En el alcance mínimo el personaje encuentra
 una llave para salir de las catacumbas y escapa con éxito.
 
-![alt](imagenes/shotgunking.png)
+![alt](https://github.com/felipebeto/Proyecto_final-Roads_to_Rome/blob/main/imagenes/shotgunking.png)
 
 Referencia visual de la ambientación de las catacumbas romanas. Servirá de
 orientación para el diseño de salas, pero habrá libertades creativas. Extraída
